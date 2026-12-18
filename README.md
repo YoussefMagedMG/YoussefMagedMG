@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="./banner_animated.gif" width="100%" alt="Youssef Maged Banner"/>
-
+<img src="https://github.com/user-attachments/assets/0607c651-cfb7-454b-b570-02a8ab93bfbe" width="100%" alt="Youssef Maged Banner"/>
 # Hey there! I'm Youssef Maged 👋
 
 ### 💻 Developer | 🔧 Maker | 💡 Inventor
