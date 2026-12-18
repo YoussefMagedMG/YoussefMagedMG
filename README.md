@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="60%" alt="Hello Coders"/>
+<img src="https://raw.githubusercontent.com/YoussefMagedMG/YoussefMagedMG/main/banner_animated.gif" width="100%" alt="Youssef Maged Banner"/>
 
 # Hey there! I'm Youssef Maged 👋
 
@@ -13,12 +13,12 @@ Badr University in Assiut (BUA) — Egypt 🇪🇬
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-maged-225295455/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/__youssefmaged__/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1EwuVeZhmZ/)
-[![Snapchat](https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black)](https://www.snapchat.com/add/youssefmagedmg)
+[[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/youssef-maged-225295455/)
+[[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white]](https://www.instagram.com/__youssefmaged__/)
+[[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white]](https://www.facebook.com/share/1EwuVeZhmZ/)
+[[https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black]](https://www.snapchat.com/add/youssefmagedmg)
 
-![Profile Views](https://komarev.com/ghpvc/?username=YoussefMagedMG&style=flat&color=blueviolet&label=PROFILE+VIEWS)
+[https://komarev.com/ghpvc/?username=YoussefMagedMG&style=flat&color=blueviolet&label=PROFILE+VIEWS]
 
 </div>
 
@@ -44,27 +44,27 @@ I enjoy turning ideas into reality, whether through building software applicatio
 
 ### 💻 Programming Languages
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+[https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white]
+[https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white]
+[https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white]
+[https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white]
 
 ### 🗄️ Database
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=sqlite&logoColor=white)
+[https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white]
+[https://img.shields.io/badge/SQL-4479A1?style=flat&logo=sqlite&logoColor=white]
 
 ### ⚙️ Development Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
+[https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white]
+[https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white]
+[https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white]
+[https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white]
 
 ### 💻 Platforms
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=flat&logo=ios&logoColor=white)
+[https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white]
+[https://img.shields.io/badge/iOS-000000?style=flat&logo=ios&logoColor=white]
 
 ---
 
@@ -111,7 +111,7 @@ From woodworking to electronics, I love experimenting with ideas and turning the
 
 **Featured Creation:**
 
-[![Wooden Laptop Desk](https://img.shields.io/badge/Instagram-Watch_My_Woodworking_Project-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reel/DUwN17riA06/)
+[[https://img.shields.io/badge/Instagram-Watch_My_Woodworking_Project-E4405F?style=for-the-badge&logo=instagram&logoColor=white]](https://www.instagram.com/reel/DUwN17riA06/)
 
 ### ⚡ Electronics & DIY
 
@@ -187,4 +187,4 @@ When I'm not coding or building something, you'll probably find me enjoying:
 
 *Keep learning, keep building, and never stop creating.*
 
-</div>
+</div><img width="2240" height="448" alt="banner_animated" src="https://github.com/user-attachments/assets/9a8d27d0-27a7-4d4e-8971-ecb58a9a3a49" />
