@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YoussefMagedMG/YoussefMagedMG/main/banner_animated.gif" width="100%" alt="Youssef Maged Banner"/>
+<img src="https://raw.githubusercontent.com/![Uploading banner_animated.gif…]()
+YoussefMagedMG/YoussefMagedMG/main/banner_animated.gif" width="100%" alt="Youssef Maged Banner"/>
 
 # Hey there! I'm Youssef Maged 👋
 
