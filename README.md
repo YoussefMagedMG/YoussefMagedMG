@@ -1,23 +1,30 @@
 <div align="center">
 
 <img src="https://github.com/user-attachments/assets/0607c651-cfb7-454b-b570-02a8ab93bfbe" width="100%" alt="Youssef Maged Banner"/>
-# Hey there! I'm Youssef Maged 👋
 
-### 💻 Developer | 🔧 Maker | 💡 Inventor
+<br><br>
 
-**Computer Science & Artificial Intelligence Student**  
-Badr University in Assiut (BUA) — Egypt 🇪🇬
+<h1>Hey there! I'm Youssef Maged 👋</h1>
 
-*Turning ideas into reality, one project at a time.*
+<h3>💻 Developer | 🔧 Maker | 💡 Inventor</h3>
+
+<p>
+  <strong>Computer Science &amp; Artificial Intelligence Student</strong><br>
+  Badr University in Assiut (BUA) — Egypt 🇪🇬
+</p>
+
+<p><em>Turning ideas into reality, one project at a time.</em></p>
 
 <br>
 
-[[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/youssef-maged-225295455/)
-[[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white]](https://www.instagram.com/__youssefmaged__/)
-[[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white]](https://www.facebook.com/share/1EwuVeZhmZ/)
-[[https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black]](https://www.snapchat.com/add/youssefmagedmg)
+<a href="https://www.linkedin.com/in/youssef-maged-225295455/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/__youssefmaged__/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.facebook.com/share/1EwuVeZhmZ/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://www.snapchat.com/add/youssefmagedmg"><img src="https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black" alt="Snapchat"/></a>
 
-[https://komarev.com/ghpvc/?username=YoussefMagedMG&style=flat&color=blueviolet&label=PROFILE+VIEWS]
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=YoussefMagedMG&style=flat&color=blueviolet&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
