@@ -90,7 +90,14 @@ My main goal is to develop my own mobile applications, with the freedom to custo
 - Object-Oriented Programming
 - Database Design
 
-*More software projects coming soon! 🚀*
+### 🎟️ Smart Event Ticketing & Reservation System
+A Java console app that books tickets for concerts, conferences and sports matches, with swappable discounts, payment methods, refund policies and notification channels.
+
+- **Built with:** Java, no external libraries
+- **What I practiced:** interfaces and polymorphism, the strategy pattern, dependency injection and SOLID
+- **Team project** built with classmates for our OOP course
+
+[View the code on GitHub →](https://github.com/YoussefMagedMG/Smart-Event-Ticketing-System)
 
 ---
 
