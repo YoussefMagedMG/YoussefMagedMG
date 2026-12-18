@@ -107,9 +107,9 @@ From woodworking to electronics, I love experimenting with ideas and turning the
 - 🖥️ Custom Laptop Stand.
 - ✍️ Personalized Wooden Desk Name Stand.
 
-**Featured Creation:**
+<p><strong>Featured Project — Wooden Laptop Desk:</strong></p>
 
-[[https://img.shields.io/badge/Instagram-Watch_My_Woodworking_Project-E4405F?style=for-the-badge&logo=instagram&logoColor=white]](https://www.instagram.com/reel/DUwN17riA06/)
+<a href="https://www.instagram.com/reel/DUwN17riA06/"><img src="https://img.shields.io/badge/Instagram-Watch_My_Woodworking_Project-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Wooden Laptop Desk"/></a>
 
 ### ⚡ Electronics & DIY
 
