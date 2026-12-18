@@ -150,16 +150,16 @@ When I'm not coding or building something, you'll probably find me enjoying:
 <div align="center">
 
 <a href="https://github.com/YoussefMagedMG">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YoussefMagedMG&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefMagedMG&layout=compact&theme=tokyonight&hide_border=true"/>
-
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YoussefMagedMG&theme=nord_dark" width="32.5%" alt="Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YoussefMagedMG&theme=nord_dark" width="32.5%" alt="Top Languages by Repo"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YoussefMagedMG&theme=nord_dark" width="32.5%" alt="Top Languages by Commit"/>
 </a>
 
-<br><br>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=YoussefMagedMG&theme=tokyonight&hide_border=true"/>
+<details>
+<summary>More stats</summary>
+<br>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YoussefMagedMG&theme=nord_dark" width="85%" alt="Profile Details"/>
+</details>
 
 </div>
 
@@ -168,29 +168,17 @@ When I'm not coding or building something, you'll probably find me enjoying:
 ## 🔄 The Developer's Cycle
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="12%" alt="Debugging"/>
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="12%" alt="Working"/>
-
-&nbsp;&nbsp;&nbsp;&nbsp;
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="12%" alt="Unexpected Results"/>
-
-<br>
-
-**Debugging → It Works → I Have No Idea Why!**
-
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Debugging"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="Working"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="Unexpected Results"/>
+<br><br>
+<strong>Debugging → It Works → I Have No Idea Why!</strong>
 </div>
 
 ---
 
 <div align="center">
 
-### 💜 Thanks for visiting my profile!
+<h3>🩶 Thanks for visiting my profile!</h3>
 
-*Keep learning, keep building, and never stop creating.*
+<p><em>Keep learning, keep building, and never stop creating.</em></p>
 
 </div>
