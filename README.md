@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/![Uploading banner_animated.gif…]()
-YoussefMagedMG/YoussefMagedMG/main/banner_animated.gif" width="100%" alt="Youssef Maged Banner"/>
+<img src="./banner_animated.gif" width="100%" alt="Youssef Maged Banner"/>
 
 # Hey there! I'm Youssef Maged 👋
 
@@ -188,4 +187,4 @@ When I'm not coding or building something, you'll probably find me enjoying:
 
 *Keep learning, keep building, and never stop creating.*
 
-</div><img width="2240" height="448" alt="banner_animated" src="https://github.com/user-attachments/assets/9a8d27d0-27a7-4d4e-8971-ecb58a9a3a49" />
+</div>
