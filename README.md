@@ -17,7 +17,7 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/youssefmagedmg/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/youssefmagedmg/"><img src="assets/badges/linkedin.svg?v=1" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/__youssefmaged__/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="https://www.facebook.com/share/1EwuVeZhmZ/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 <a href="https://www.snapchat.com/add/youssefmagedmg"><img src="https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black" alt="Snapchat"/></a>
@@ -146,7 +146,7 @@ When I'm not coding or building something, you'll probably find me enjoying:
 
 ## 🏅 Certifications
 
-![🤖 Huawei ICT Academy — Overview of AI](assets/badges/huawei-overview-ai.svg?v=2) ![💻 Badr University — Summer Programming Camp 48h](assets/badges/bua-summer-camp.svg?v=2)
+[![🤖 Huawei ICT Academy — Overview of AI](assets/badges/huawei-overview-ai.svg?v=2)](https://www.linkedin.com/in/youssefmagedmg/details/certifications/) [![💻 Badr University — Summer Programming Camp 48h](assets/badges/bua-summer-camp.svg?v=2)](https://www.linkedin.com/in/youssefmagedmg/details/certifications/)
 
 [![🌐 Network — 100% — Verify ✓](assets/badges/network.svg?v=2)](https://devhubai.net/verify/CERT-2026-J20XER) [![🖥️ Computer Architecture — 100% — Verify ✓](assets/badges/computer-architecture.svg?v=2)](https://devhubai.net/verify/CERT-2026-2KTQ2H) [![⌨️ Structured Programming — 100% — Verify ✓](assets/badges/structured-programming.svg?v=2)](https://devhubai.net/verify/CERT-2026-70GQK4)
 
