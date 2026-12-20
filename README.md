@@ -17,7 +17,7 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/youssef-maged-225295455/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/youssefmagedmg/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/__youssefmaged__/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="https://www.facebook.com/share/1EwuVeZhmZ/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 <a href="https://www.snapchat.com/add/youssefmagedmg"><img src="https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black" alt="Snapchat"/></a>
@@ -141,6 +141,20 @@ When I'm not coding or building something, you'll probably find me enjoying:
 - 📷 Photography
 - 🏋️ Fitness & Gym
 - 🚗 Cars
+
+---
+
+## 🏅 Certifications
+
+![🤖 Huawei ICT Academy — Overview of AI](assets/badges/huawei-overview-ai.svg) ![💻 Badr University — Summer Programming Camp 48h](assets/badges/bua-summer-camp.svg)
+
+[![🌐 Network — 100% — Verify ✓](assets/badges/network.svg)](https://devhubai.net/verify/CERT-2026-J20XER) [![🖥️ Computer Architecture — 100% — Verify ✓](assets/badges/computer-architecture.svg)](https://devhubai.net/verify/CERT-2026-2KTQ2H) [![⌨️ Structured Programming — 100% — Verify ✓](assets/badges/structured-programming.svg)](https://devhubai.net/verify/CERT-2026-70GQK4)
+
+[![🐍 Python & Bash Basics — 90% — Verify ✓](assets/badges/python-bash.svg)](https://devhubai.net/verify/CERT-2026-6SD3VM) [![🔌 Logic Design — 83% — Verify ✓](assets/badges/logic-design.svg)](https://devhubai.net/verify/CERT-2026-WJH0XT)
+
+[![🧩 C++ OOP — IT Legend — Verify ✓](assets/badges/cpp-oop.svg)](https://itlegend.net/ar/certificate/2HD3ESVA) [![⚙️ C++ — IT Legend — Verify ✓](assets/badges/cpp.svg)](https://itlegend.net/ar/certificate/WIB2UUI6) [![🧠 Algorithms & Problem Solving L1 — IT Legend — Verify ✓](assets/badges/algorithms.svg)](https://itlegend.net/ar/certificate/263H5GO4)
+
+[![🎓 Intro to Computer Science — IT Legend — Verify ✓](assets/badges/intro-cs.svg)](https://itlegend.net/ar/certificate/3GJM8CGQ)
 
 ---
 
