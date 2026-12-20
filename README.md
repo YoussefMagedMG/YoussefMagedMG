@@ -17,7 +17,7 @@
 
 <br>
 
-<a href="https://www.linkedin.com/in/youssefmagedmg/"><img src="assets/badges/linkedin.svg?v=1" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/youssefmagedmg/"><img src="assets/badges/linkedin.svg?v=2" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/__youssefmaged__/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="https://www.facebook.com/share/1EwuVeZhmZ/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 <a href="https://www.snapchat.com/add/youssefmagedmg"><img src="https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black" alt="Snapchat"/></a>
