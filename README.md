@@ -146,15 +146,15 @@ When I'm not coding or building something, you'll probably find me enjoying:
 
 ## 🏅 Certifications
 
-![🤖 Huawei ICT Academy — Overview of AI](assets/badges/huawei-overview-ai.svg) ![💻 Badr University — Summer Programming Camp 48h](assets/badges/bua-summer-camp.svg)
+![🤖 Huawei ICT Academy — Overview of AI](assets/badges/huawei-overview-ai.svg?v=2) ![💻 Badr University — Summer Programming Camp 48h](assets/badges/bua-summer-camp.svg?v=2)
 
-[![🌐 Network — 100% — Verify ✓](assets/badges/network.svg)](https://devhubai.net/verify/CERT-2026-J20XER) [![🖥️ Computer Architecture — 100% — Verify ✓](assets/badges/computer-architecture.svg)](https://devhubai.net/verify/CERT-2026-2KTQ2H) [![⌨️ Structured Programming — 100% — Verify ✓](assets/badges/structured-programming.svg)](https://devhubai.net/verify/CERT-2026-70GQK4)
+[![🌐 Network — 100% — Verify ✓](assets/badges/network.svg?v=2)](https://devhubai.net/verify/CERT-2026-J20XER) [![🖥️ Computer Architecture — 100% — Verify ✓](assets/badges/computer-architecture.svg?v=2)](https://devhubai.net/verify/CERT-2026-2KTQ2H) [![⌨️ Structured Programming — 100% — Verify ✓](assets/badges/structured-programming.svg?v=2)](https://devhubai.net/verify/CERT-2026-70GQK4)
 
-[![🐍 Python & Bash Basics — 90% — Verify ✓](assets/badges/python-bash.svg)](https://devhubai.net/verify/CERT-2026-6SD3VM) [![🔌 Logic Design — 83% — Verify ✓](assets/badges/logic-design.svg)](https://devhubai.net/verify/CERT-2026-WJH0XT)
+[![🐍 Python & Bash Basics — 90% — Verify ✓](assets/badges/python-bash.svg?v=2)](https://devhubai.net/verify/CERT-2026-6SD3VM) [![🔌 Logic Design — 83% — Verify ✓](assets/badges/logic-design.svg?v=2)](https://devhubai.net/verify/CERT-2026-WJH0XT)
 
-[![🧩 C++ OOP — IT Legend — Verify ✓](assets/badges/cpp-oop.svg)](https://itlegend.net/ar/certificate/2HD3ESVA) [![⚙️ C++ — IT Legend — Verify ✓](assets/badges/cpp.svg)](https://itlegend.net/ar/certificate/WIB2UUI6) [![🧠 Algorithms & Problem Solving L1 — IT Legend — Verify ✓](assets/badges/algorithms.svg)](https://itlegend.net/ar/certificate/263H5GO4)
+[![🧩 C++ OOP — IT Legend — Verify ✓](assets/badges/cpp-oop.svg?v=2)](https://itlegend.net/ar/certificate/2HD3ESVA) [![⚙️ C++ — IT Legend — Verify ✓](assets/badges/cpp.svg?v=2)](https://itlegend.net/ar/certificate/WIB2UUI6) [![🧠 Algorithms & Problem Solving L1 — IT Legend — Verify ✓](assets/badges/algorithms.svg?v=2)](https://itlegend.net/ar/certificate/263H5GO4)
 
-[![🎓 Intro to Computer Science — IT Legend — Verify ✓](assets/badges/intro-cs.svg)](https://itlegend.net/ar/certificate/3GJM8CGQ)
+[![🎓 Intro to Computer Science — IT Legend — Verify ✓](assets/badges/intro-cs.svg?v=2)](https://itlegend.net/ar/certificate/3GJM8CGQ)
 
 ---
 
